@@ -80,6 +80,7 @@ cd Face-Tracking-Application</code></pre>
         <h2>Contact Information</h2>
         <p>- <strong>Yaswanth</strong>: <a href="mailto:mallisettiyaswanth@example.com">mallisettiyaswanth@example.com</a></p>
         <p>- <strong>GitHub Project URL</strong>: <a href="https://github.com/Yaswanth791504">https://github.com/Yaswanth791504</a></p>
+<p>- <strong>LinkedIn Profile URL</strong>: <a href="https://www.linkedin.com/in/Yaswanth791504/">https://www.linkedin.com/in/Yaswanth791504/</a></p>
     </footer>
 </body>
 </html>
