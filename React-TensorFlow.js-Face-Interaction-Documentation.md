@@ -26,8 +26,8 @@
     <section>
         <h2>Installation Instructions</h2>
         <h3>1. Clone the Repository</h3>
-        <pre><code>git clone https://github.com/yourusername/react-tensorflow-face-interaction.git
-cd react-tensorflow-face-interaction</code></pre>
+        <pre><code>git clone https://github.com/Yaswanth791504/Face-Tracking-Application.git
+cd Face-Tracking-Application</code></pre>
         <h3>2. Install Dependencies</h3>
         <pre><code>npm install</code></pre>
         <h3>3. Run the Development Server</h3>
@@ -78,8 +78,8 @@ cd react-tensorflow-face-interaction</code></pre>
         <h2>License</h2>
         <p>This project is released under the MIT License, which allows modification and redistribution for both personal and commercial purposes. See the <code>LICENSE</code> file in the repository for full details.</p>
         <h2>Contact Information</h2>
-        <p>- <strong>Your Name</strong>: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
-        <p>- <strong>GitHub Project URL</strong>: <a href="https://github.com/yourusername/react-tensorflow-face-interaction">https://github.com/yourusername/react-tensorflow-face-interaction</a></p>
+        <p>- <strong>Yaswanth</strong>: <a href="mailto:mallisettiyaswanth@example.com">mallisettiyaswanth@example.com</a></p>
+        <p>- <strong>GitHub Project URL</strong>: <a href="https://github.com/Yaswanth791504/Face-Tracking-Application.git">https://github.com/Yaswanth791504/Face-Tracking-Application.git</a></p>
     </footer>
 </body>
 </html>
