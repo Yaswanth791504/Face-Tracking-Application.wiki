@@ -70,7 +70,7 @@ cd Face-Tracking-Application</code></pre>
         <ul>
             <li><code>src/</code>: Source directory for all the project code.</li>
             <li><code>App.js</code>: Main React component integrating TensorFlow.js and managing state and UI.</li>
-            <li><code>faceModel.js</code>: TensorFlow.js models and logic for facial interaction detection.</li>
+            <li><code>src/componets/FaceDetection.js</code>: TensorFlow.js models and logic for facial interaction detection.</li>
             <li><code>utils/</code>: Utility functions to support various application operations.</li>
         </ul>
     </section>
