@@ -79,7 +79,7 @@ cd Face-Tracking-Application</code></pre>
         <p>This project is released under the MIT License, which allows modification and redistribution for both personal and commercial purposes. See the <code>LICENSE</code> file in the repository for full details.</p>
         <h2>Contact Information</h2>
         <p>- <strong>Yaswanth</strong>: <a href="mailto:mallisettiyaswanth@example.com">mallisettiyaswanth@example.com</a></p>
-        <p>- <strong>GitHub Project URL</strong>: <a href="https://github.com/Yaswanth791504/Face-Tracking-Application.git">https://github.com/Yaswanth791504/Face-Tracking-Application.git</a></p>
+        <p>- <strong>GitHub Project URL</strong>: <a href="https://github.com/Yaswanth791504">https://github.com/Yaswanth791504</a></p>
     </footer>
 </body>
 </html>
